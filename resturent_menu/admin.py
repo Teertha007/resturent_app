@@ -4,7 +4,7 @@ from .models import Item
 # Register your models here.
 class MenuItemAdmin(admin.ModelAdmin):
     list_display = ("meal", "status")
-    list_filter = ("status",)
+    list_filter = ("status","meal_type")
     search_fields = ("meal","description")
 
 
